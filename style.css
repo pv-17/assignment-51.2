@@ -1,0 +1,31 @@
+.bg-green{
+    background-color: green;
+}
+
+.border-solid{
+    border: 8px solid black;
+}
+
+.border-dotted{
+    border: 4px dotted black;
+}
+
+.align-center{
+    text-align:center;
+}
+
+.display-inline{
+    display: inline-block;
+}
+
+.padding-2{
+    padding:10px;
+}
+
+.margin-top-2{
+    margin-top: 12px;
+}
+
+.height{
+    height:60vh;
+}
